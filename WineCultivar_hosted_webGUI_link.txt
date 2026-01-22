@@ -1,0 +1,6 @@
+Name: Segla Pentho Sesi
+Matric Number: 22CG031952
+Machine Learning Algorithm Used: Random Forest Classifier
+Model Persistence Method: Joblib
+Live URL: https://your-hosted-link-here
+GitHub Repository: https://github.com/your-username/WineCultivar_Project_PenthoSegla_XXXXXX
